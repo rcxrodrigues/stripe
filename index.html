@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15 Exercícios para Secar a Barriga — Ebook Digital</title>
+<meta name="description" content="Ebook com 15 exercícios para secar a barriga em casa, sem equipamento. Passo a passo em fotos, cronograma de 4 semanas e garantia de 7 dias.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14140F;
+    --ink-soft:#4B4B43;
+    --paper:#FCFBF8;
+    --paper-alt:#FFFFFF;
+    --mist:#EEF3EF;
+    --line:rgba(20,20,15,0.12);
+    --flame:#FF4B2E;
+    --flame-dark:#E13B20;
+    --forest:#1B6B45;
+    --forest-soft:#E4F0E9;
+    --gold:#FFB627;
+    --radius:14px;
+    --maxw:1120px;
+    --shadow:0 18px 40px -20px rgba(20,20,15,0.35);
+  }
+  *{box-sizing:border-box;}
+  .hero .wrap > *, .inside-layout > *, .pain-grid > *, .exercise-grid > *,
+  .who-grid > *, .testi-grid > *, .offer > *{min-width:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Manrope',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  h1,h2,h3{
+    font-family:'Bebas Neue',system-ui,sans-serif;
+    font-weight:400;
+    letter-spacing:0.01em;
+    line-height:0.98;
+    margin:0;
+    text-transform:uppercase;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Manrope',sans-serif;
+    font-weight:800;
+    font-size:0.72rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--flame-dark);
+  }
+  .eyebrow::before{
+    content:"";
+    width:18px;height:2px;
+    background:var(--flame);
+    display:inline-block;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-family:'Manrope',sans-serif;
+    font-weight:800;
+    font-size:1rem;
+    letter-spacing:0.01em;
+    padding:16px 28px;
+    border-radius:999px;
+    border:2px solid transparent;
+    cursor:pointer;
+    text-decoration:none;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--flame);
+    color:#fff;
+    box-shadow:0 12px 24px -10px rgba(255,75,46,0.65);
+  }
+  .btn-primary:hover{background:var(--flame-dark);transform:translateY(-2px);}
+  .btn-ghost{
+    background:transparent;
+    border-color:var(--ink);
+    color:var(--ink);
+  }
+  .btn-ghost:hover{background:var(--ink);color:var(--paper);}
+  .btn-block{width:100%;}
+  .btn-lg{padding:19px 32px;font-size:1.08rem;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    background:rgba(252,251,248,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    padding-top:14px;padding-bottom:14px;
+  }
+  .brand{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:1.4rem;
+    letter-spacing:0.03em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .brand span{color:var(--flame);}
+  .topbar .btn{padding:11px 20px;font-size:0.88rem;}
+  .topbar-guarantee{
+    font-size:0.78rem;font-weight:700;color:var(--forest);
+    display:flex;align-items:center;gap:6px;
+  }
+  @media (max-width:640px){ .topbar-guarantee{display:none;} }
+
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 56px;}
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr 0.85fr;
+    gap:56px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.6rem,5.4vw,4.4rem);
+    margin:14px 0 20px;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--flame);
+  }
+  .hero p.lead{
+    font-size:1.15rem;
+    color:var(--ink-soft);
+    max-width:46ch;
+    margin:0 0 28px;
+  }
+  .hero-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px;}
+  .hero-price-tag{
+    display:flex;flex-direction:column;line-height:1.15;
+  }
+  .hero-price-tag .old{font-size:0.85rem;color:var(--ink-soft);text-decoration:line-through;}
+  .hero-price-tag .new{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--forest);}
+  .trust-row{
+    margin-top:36px;
+    display:flex;flex-wrap:wrap;gap:24px 32px;
+    font-size:0.85rem;color:var(--ink-soft);font-weight:600;
+  }
+  .trust-row .item{display:flex;align-items:center;gap:8px;}
+  .trust-row svg{width:16px;height:16px;flex:none;color:var(--forest);}
+
+  .dial-wrap{
+    position:relative;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .dial-badge{
+    position:absolute;
+    top:6%;
+    right:2%;
+    background:var(--ink);
+    color:var(--paper);
+    font-family:'Bebas Neue',sans-serif;
+    font-size:0.95rem;
+    letter-spacing:0.05em;
+    padding:10px 16px;
+    border-radius:999px;
+    transform:rotate(6deg);
+    box-shadow:var(--shadow);
+  }
+  .dial{width:min(100%,360px);}
+  .dial-center{
+    text-align:center;
+  }
+  .dial-center .num{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:4.6rem;
+    display:block;
+    line-height:0.9;
+  }
+  .dial-center .label{
+    font-size:0.8rem;
+    font-weight:800;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  .dial-sub{
+    text-align:center;
+    margin-top:14px;
+    font-weight:800;
+    font-size:0.82rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--forest);
+    background:var(--forest-soft);
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:999px;
+  }
+  .dial-sub-wrap{text-align:center;}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px;}
+    .dial-wrap{order:-1;}
+    .dial{width:min(72vw,320px);}
+  }
+
+  /* ---------- section shells ---------- */
+  section{padding:76px 0;}
+  .section-alt{background:var(--mist);}
+  .section-head{max-width:640px;margin:0 0 44px;}
+  .section-head h2{font-size:clamp(2rem,4vw,2.9rem);margin-top:12px;}
+  .section-head p{color:var(--ink-soft);font-size:1.05rem;margin-top:14px;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+
+  /* ---------- pain points ---------- */
+  .pain-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
+  }
+  .pain-card{
+    background:var(--paper-alt);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px 24px;
+    display:flex;gap:14px;align-items:flex-start;
+    font-weight:600;
+  }
+  .pain-card svg{flex:none;width:22px;height:22px;color:var(--flame);margin-top:2px;}
+  @media (max-width:700px){ .pain-grid{grid-template-columns:1fr;} }
+
+  /* ---------- what's inside ---------- */
+  .inside-layout{display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:start;}
+  .feature-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px;}
+  .feature-list li{display:flex;gap:14px;align-items:flex-start;font-weight:600;}
+  .feature-list svg{flex:none;width:22px;height:22px;color:var(--forest);margin-top:2px;}
+  .feature-list .sub{display:block;font-weight:500;color:var(--ink-soft);font-size:0.92rem;margin-top:2px;}
+
+  .exercise-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:12px;
+  }
+  .exercise-card{
+    background:var(--paper-alt);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:18px 18px 16px;
+    position:relative;
+    overflow:hidden;
+  }
+  .exercise-card .n{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:2rem;
+    color:var(--flame);
+    display:block;
+    line-height:1;
+  }
+  .exercise-card .t{font-weight:700;font-size:0.95rem;margin-top:6px;display:block;}
+  .exercise-card.more{
+    background:var(--ink);color:var(--paper);
+    display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  }
+  .exercise-card.more .n{color:var(--gold);}
+  @media (max-width:900px){ .inside-layout{grid-template-columns:1fr;} }
+  @media (max-width:480px){ .exercise-grid{grid-template-columns:1fr 1fr;} }
+
+  /* ---------- for who ---------- */
+  .who-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .who-card{border-radius:var(--radius);padding:28px;}
+  .who-card.yes{background:var(--forest-soft);border:1px solid rgba(27,107,69,0.25);}
+  .who-card.no{background:var(--paper-alt);border:1px solid var(--line);}
+  .who-card h3{font-family:'Manrope',sans-serif;font-weight:800;text-transform:none;font-size:1.05rem;margin-bottom:16px;}
+  .who-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .who-card li{display:flex;gap:10px;font-weight:600;font-size:0.95rem;}
+  .who-card.yes li svg{color:var(--forest);}
+  .who-card.no li svg{color:var(--ink-soft);}
+  .who-card svg{flex:none;width:18px;height:18px;margin-top:3px;}
+  @media (max-width:700px){ .who-grid{grid-template-columns:1fr;} }
+
+  /* ---------- testimonials ---------- */
+  .testi-note{
+    font-size:0.82rem;color:var(--ink-soft);font-style:italic;margin-top:-20px;margin-bottom:36px;
+  }
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .testi-card{
+    background:var(--paper-alt);border:1px dashed var(--line);
+    border-radius:var(--radius);padding:24px;
+  }
+  .testi-card .stars{color:var(--gold);letter-spacing:2px;font-size:0.9rem;margin-bottom:10px;}
+  .testi-card p{margin:0 0 16px;color:var(--ink-soft);font-size:0.95rem;}
+  .testi-person{display:flex;align-items:center;gap:10px;}
+  .testi-avatar{
+    width:36px;height:36px;border-radius:50%;
+    background:var(--mist);color:var(--ink-soft);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:0.8rem;
+  }
+  .testi-person .name{font-weight:700;font-size:0.88rem;}
+  .testi-person .role{font-size:0.78rem;color:var(--ink-soft);}
+  @media (max-width:900px){ .testi-grid{grid-template-columns:1fr;} }
+
+  /* ---------- offer ---------- */
+  .offer{
+    background:var(--ink);color:var(--paper);
+    border-radius:24px;
+    padding:0;
+    overflow:hidden;
+    display:grid;grid-template-columns:1.1fr 0.9fr;
+  }
+  .offer-copy{padding:48px;}
+  .offer-copy .eyebrow{color:var(--gold);}
+  .offer-copy .eyebrow::before{background:var(--gold);}
+  .offer-copy h2{font-size:clamp(2rem,4vw,2.8rem);margin:14px 0 18px;color:#fff;}
+  .offer-copy p{color:#d8d7cf;max-width:44ch;}
+  .offer-list{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .offer-list li{display:flex;gap:10px;font-weight:600;font-size:0.95rem;color:#f1f0ea;}
+  .offer-list svg{flex:none;width:18px;height:18px;color:var(--gold);margin-top:3px;}
+  .offer-card{
+    background:var(--paper);color:var(--ink);
+    padding:44px 40px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+  }
+  .countdown{
+    display:flex;align-items:center;gap:8px;
+    font-size:0.8rem;font-weight:800;letter-spacing:0.06em;
+    color:var(--flame-dark);text-transform:uppercase;margin-bottom:18px;
+  }
+  .countdown svg{width:16px;height:16px;}
+  .countdown .time{font-variant-numeric:tabular-nums;background:#fff;border:1px solid var(--line);padding:2px 8px;border-radius:6px;color:var(--ink);}
+  .offer-card .old-price{color:var(--ink-soft);text-decoration:line-through;font-size:1rem;}
+  .offer-card .new-price{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:4rem;line-height:0.9;margin:6px 0 2px;
+  }
+  .offer-card .pix{font-size:0.9rem;color:var(--forest);font-weight:700;margin-bottom:22px;}
+  .offer-card .btn{margin-bottom:16px;}
+  .offer-card .guarantee{
+    display:flex;align-items:center;gap:8px;font-size:0.8rem;color:var(--ink-soft);font-weight:600;
+  }
+  .offer-card .guarantee svg{width:16px;height:16px;color:var(--forest);}
+  @media (max-width:900px){
+    .offer{grid-template-columns:1fr;}
+    .offer-copy{padding:36px 28px;}
+    .offer-card{padding:36px 28px;}
+  }
+
+  /* ---------- faq ---------- */
+  .faq-list{max-width:760px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;
+    padding:22px 4px;font-family:'Manrope',sans-serif;font-weight:700;font-size:1.02rem;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    cursor:pointer;color:var(--ink);
+  }
+  .faq-q .plus{
+    flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink);
+    display:flex;align-items:center;justify-content:center;font-size:1rem;
+    transition:transform .2s ease;
+  }
+  .faq-item[data-open="true"] .plus{transform:rotate(45deg);background:var(--ink);color:var(--paper);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .25s ease;
+    color:var(--ink-soft);font-size:0.96rem;
+  }
+  .faq-a p{margin:0 4px 20px;max-width:60ch;}
+  .faq-item[data-open="true"] .faq-a{max-height:200px;}
+
+  /* ---------- final cta ---------- */
+  .final-cta{
+    text-align:center;padding:80px 0;
+  }
+  .final-cta h2{font-size:clamp(2.2rem,5vw,3.4rem);}
+  .final-cta p{color:var(--ink-soft);max-width:50ch;margin:16px auto 32px;font-size:1.05rem;}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);padding:36px 0 100px;}
+  footer .wrap{display:flex;flex-direction:column;gap:14px;}
+  .disclaimer{font-size:0.78rem;color:var(--ink-soft);max-width:70ch;line-height:1.6;}
+  .copyright{font-size:0.78rem;color:var(--ink-soft);}
+
+  /* ---------- sticky mobile bar ---------- */
+  .mobile-bar{
+    position:fixed;bottom:0;left:0;right:0;z-index:50;
+    background:var(--paper-alt);
+    border-top:1px solid var(--line);
+    padding:12px 16px;
+    display:none;
+    align-items:center;justify-content:space-between;gap:12px;
+    box-shadow:0 -8px 24px -12px rgba(0,0,0,0.2);
+  }
+  .mobile-bar .price{line-height:1.1;}
+  .mobile-bar .price .old{font-size:0.72rem;color:var(--ink-soft);text-decoration:line-through;}
+  .mobile-bar .price .new{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--forest);}
+  .mobile-bar .btn{padding:13px 22px;font-size:0.9rem;}
+  @media (max-width:640px){
+    .mobile-bar{display:flex;}
+    footer{padding-bottom:110px;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">15<span>/</span>SECA</div>
+    <div class="topbar-guarantee">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+      Garantia de 7 dias
+    </div>
+    <a href="#oferta" class="btn btn-primary">Quero o ebook</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">Ebook digital · PDF · Acesso imediato</span>
+      <h1>15 exercícios.<br>20 minutos.<br><em>Zero equipamento.</em></h1>
+      <p class="lead">Um guia direto ao ponto para treinar o abdômen em casa: 15 exercícios explicados em fotos, cronograma de 4 semanas e tabela de progressão — sem academia, sem aparelho, sem enrolação.</p>
+      <div class="hero-cta-row">
+        <a href="#oferta" class="btn btn-primary btn-lg">Quero secar a barriga</a>
+        <div class="hero-price-tag">
+          <span class="old">de R$67,00</span>
+          <span class="new">R$27,00</span>
+        </div>
+      </div>
+      <div class="trust-row">
+        <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Passo a passo em fotos</span>
+        <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Treino em casa</span>
+        <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Garantia de 7 dias</span>
+      </div>
+    </div>
+    <div class="dial-wrap">
+      <div class="dial-badge">CIRCUITO&nbsp;ÚNICO</div>
+      <div>
+        <svg class="dial" viewBox="0 0 300 300" id="dialSvg">
+          <circle cx="150" cy="150" r="120" fill="none" stroke="var(--line)" stroke-width="14"/>
+          <circle id="dialProgress" cx="150" cy="150" r="120" fill="none" stroke="url(#dialGrad)" stroke-width="14"
+                  stroke-linecap="round" transform="rotate(-90 150 150)"/>
+          <defs>
+            <linearGradient id="dialGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FF4B2E"/>
+              <stop offset="100%" stop-color="#1B6B45"/>
+            </linearGradient>
+          </defs>
+          <g id="dialTicks"></g>
+          <foreignObject x="60" y="105" width="180" height="90">
+            <div xmlns="http://www.w3.org/1999/xhtml" class="dial-center">
+              <span class="num">15</span>
+              <span class="label">exercícios</span>
+            </div>
+          </foreignObject>
+        </svg>
+        <div class="dial-sub-wrap"><span class="dial-sub">20 min por dia</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">O problema</span>
+      <h2>Você já tentou de tudo e a barriga não sai do lugar?</h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+        Já fez dieta, já fez exercício, e a barriga continua igual.
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+        Não tem tempo (nem vontade) de ir à academia todo dia.
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+        Não sabe quais exercícios realmente funcionam pra região do abdômen.
+      </div>
+      <div class="pain-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+        Já comprou treino genérico, sem cronograma e sem explicação clara.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="conteudo">
+  <div class="wrap">
+    <div class="inside-layout">
+      <div>
+        <span class="eyebrow">O que vem no ebook</span>
+        <h2 style="font-size:clamp(2rem,4vw,2.9rem);margin:12px 0 24px;">Tudo o que você precisa pra treinar sem sair de casa</h2>
+        <ul class="feature-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>
+            <span>15 exercícios detalhados<span class="sub">Fotos passo a passo e explicação da execução correta.</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>
+            <span>Cronograma de 4 semanas<span class="sub">O que treinar em cada dia, do começo ao fim.</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>
+            <span>Tabela de séries por nível<span class="sub">Progressão para iniciante, intermediário e avançado.</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>
+            <span>Aquecimento e alongamento<span class="sub">Pra treinar com segurança, sem lesão.</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>
+            <span>PDF pra celular e pra impressão<span class="sub">Leve no bolso ou cole na parede do treino.</span></span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <div class="exercise-grid">
+          <div class="exercise-card"><span class="n">01</span><span class="t">Prancha abdominal</span></div>
+          <div class="exercise-card"><span class="n">02</span><span class="t">Abdominal bicicleta</span></div>
+          <div class="exercise-card"><span class="n">03</span><span class="t">Elevação de pernas</span></div>
+          <div class="exercise-card"><span class="n">04</span><span class="t">Prancha lateral</span></div>
+          <div class="exercise-card"><span class="n">05</span><span class="t">Mountain climber</span></div>
+          <div class="exercise-card"><span class="n">06</span><span class="t">Abdominal infra</span></div>
+          <div class="exercise-card more">
+            <span class="n">+09</span>
+            <span class="t">exercícios exclusivos só no ebook completo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Pra quem é</span>
+      <h2>Feito pra encaixar na sua rotina real</h2>
+    </div>
+    <div class="who-grid">
+      <div class="who-card yes">
+        <h3>Esse ebook é pra você se:</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Quer treinar em casa, sem equipamento</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Tem 20 minutos por dia pra dedicar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Quer um passo a passo claro, sem enrolação</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Já entende que resultado vem com constância</li>
+        </ul>
+      </div>
+      <div class="who-card no">
+        <h3>Não é pra você se:</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>Procura resultado sem nenhum esforço</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>Não pretende repetir o treino mais de uma vez</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>Já tem um programa de treino guiado por profissional</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Prova social</span>
+      <h2>O que dizem quem já treinou</h2>
+    </div>
+    <p class="testi-note center">Espaço reservado — substitua pelos depoimentos reais dos seus clientes antes de publicar.</p>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"[Depoimento de cliente real vai aqui — conte o resultado e a experiência dela com o ebook.]"</p>
+        <div class="testi-person">
+          <div class="testi-avatar">NC</div>
+          <div><div class="name">Nome da cliente</div><div class="role">Compradora verificada</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"[Depoimento de cliente real vai aqui — conte o resultado e a experiência dela com o ebook.]"</p>
+        <div class="testi-person">
+          <div class="testi-avatar">NC</div>
+          <div><div class="name">Nome da cliente</div><div class="role">Compradora verificada</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"[Depoimento de cliente real vai aqui — conte o resultado e a experiência dela com o ebook.]"</p>
+        <div class="testi-person">
+          <div class="testi-avatar">NC</div>
+          <div><div class="name">Nome da cliente</div><div class="role">Compradora verificada</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oferta" class="section-alt">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer-copy">
+        <span class="eyebrow">Oferta de lançamento</span>
+        <h2>Comece hoje o seu circuito de 15 exercícios</h2>
+        <p>Acesso imediato por e-mail em PDF, pra treinar ainda hoje — no computador, celular ou impresso.</p>
+        <ul class="offer-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Ebook completo com os 15 exercícios</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Cronograma de 4 semanas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Tabela de progressão por nível</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg>Garantia incondicional de 7 dias</li>
+        </ul>
+      </div>
+      <div class="offer-card">
+        <div class="countdown">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Oferta expira em <span class="time" id="countdownTime">--:--:--</span>
+        </div>
+        <span class="old-price">de R$67,00</span>
+        <span class="new-price">R$27</span>
+        <span class="pix">ou R$23,63 no PIX (12,5% off)</span>
+        <a href="#" class="btn btn-primary btn-lg btn-block">Quero o ebook agora</a>
+        <div class="guarantee">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          Compra 100% segura · Garantia de 7 dias
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">Como eu recebo o ebook?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Por e-mail, em PDF, logo após a confirmação do pagamento. Você pode abrir no celular, tablet ou computador.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">Preciso de algum equipamento?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Não. Todos os 15 exercícios usam apenas o peso do corpo — só precisa de um espaço pequeno em casa.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">Funciona pra quem tá começando agora?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Sim. O ebook traz uma tabela de progressão com versões para iniciante, intermediário e avançado.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">Dá pra imprimir?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Sim, o PDF tem uma versão pensada para impressão, além da versão otimizada para tela.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">E se eu não gostar?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Você tem 7 dias de garantia incondicional. Se não fizer sentido pra você, devolvemos 100% do valor.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <span class="eyebrow center" style="display:block;">Comece agora</span>
+    <h2>15 exercícios. 20 minutos. Hoje.</h2>
+    <p class="center">Chega de adiar. Seu circuito de treino em casa está a um clique de distância.</p>
+    <a href="#oferta" class="btn btn-primary btn-lg">Quero o ebook por R$27</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">15<span>/</span>SECA</div>
+    <p class="disclaimer">Este material tem caráter educativo e não substitui a orientação de um médico ou profissional de educação física. Consulte um especialista antes de iniciar qualquer programa de exercícios, especialmente se tiver condições de saúde pré-existentes.</p>
+    <p class="copyright">© 2026 15/SECA. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <div class="price"><span class="old">R$67,00</span><br><span class="new">R$27,00</span></div>
+  <a href="#oferta" class="btn btn-primary">Quero o ebook</a>
+</div>
+
+<script>
+  // Build the 15 tick marks around the hero dial
+  (function(){
+    var ticksGroup = document.getElementById('dialTicks');
+    var cx = 150, cy = 150, r1 = 100, r2 = 112;
+    for (var i = 0; i < 15; i++){
+      var angle = (i / 15) * 2 * Math.PI - Math.PI/2;
+      var x1 = cx + r1 * Math.cos(angle);
+      var y1 = cy + r1 * Math.sin(angle);
+      var x2 = cx + r2 * Math.cos(angle);
+      var y2 = cy + r2 * Math.sin(angle);
+      var line = document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('x1', x1.toFixed(2));
+      line.setAttribute('y1', y1.toFixed(2));
+      line.setAttribute('x2', x2.toFixed(2));
+      line.setAttribute('y2', y2.toFixed(2));
+      line.setAttribute('stroke', '#14140F');
+      line.setAttribute('stroke-width', '2');
+      line.setAttribute('opacity', '0.35');
+      ticksGroup.appendChild(line);
+    }
+
+    // Animate the progress ring drawing in on load
+    var progress = document.getElementById('dialProgress');
+    var circumference = 2 * Math.PI * 120;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    progress.setAttribute('stroke-dasharray', circumference);
+    if (reduceMotion){
+      progress.setAttribute('stroke-dashoffset', 0);
+    } else {
+      progress.setAttribute('stroke-dashoffset', circumference);
+      progress.style.transition = 'stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1)';
+      requestAnimationFrame(function(){
+        setTimeout(function(){ progress.setAttribute('stroke-dashoffset', 0); }, 150);
+      });
+    }
+  })();
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      var isOpen = item.getAttribute('data-open') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){ other.setAttribute('data-open','false'); });
+      item.setAttribute('data-open', isOpen ? 'false' : 'true');
+    });
+  });
+
+  // Countdown to end of day (resets daily)
+  (function(){
+    var el = document.getElementById('countdownTime');
+    function tick(){
+      var now = new Date();
+      var end = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);
+      var diff = Math.max(0, end - now);
+      var h = String(Math.floor(diff / 3600000)).padStart(2,'0');
+      var m = String(Math.floor((diff % 3600000) / 60000)).padStart(2,'0');
+      var s = String(Math.floor((diff % 60000) / 1000)).padStart(2,'0');
+      el.textContent = h + ':' + m + ':' + s;
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+</script>
+
+</body>
+</html>
